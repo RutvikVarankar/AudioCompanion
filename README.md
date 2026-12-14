@@ -1,5 +1,5 @@
 # AudioCompanion
-A virtual Desktop Assistant.
+A Desktop Assistant.
 The features for the same are as follows:
 1. Greet me - it greets you according to the time, whether it is morning afternoon or evening.
 2. Search from WEB - It can search anything from google, anything on YouTube and also anything on Wikipedia.
